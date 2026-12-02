@@ -14,6 +14,8 @@
 
 🏋️ Building **KanpurGym** (gym management SaaS for gyms in Kanpur) — [kanpurgym.com](https://kanpurgym.com)
 
+🎉 Built **Reventify** for a client: an Android app for booking event services, launching on Google Play soon
+
 🎓 Currently a college student, shipping products on the side
 
 💼 Open to **freelance Android & web projects**
@@ -33,9 +35,11 @@
 
 ---
 
-## 📌 Featured Project
+## 📌 Featured Projects
 
-**[gym-app](https://github.com/INFO-ADI/gym-app)** — a multi-gym management platform. One codebase powers a separate, branded app for each gym (members, plans, payments, attendance). Live at [kanpurgym.com](https://kanpurgym.com).
+**[KanpurGym](https://github.com/INFO-ADI/kanpurgym)**: a multi-gym management SaaS. One codebase gives each gym its own branded app for members, plans, payments, attendance and WhatsApp renewal reminders. Live at [kanpurgym.com](https://kanpurgym.com).
+
+**Reventify** *(client project · launching on Google Play soon)*: an Android app for booking event services like decoration, catering, photography, music, venues, makeup, lighting and transport. Phone-number login, booking flow, saved addresses and order tracking. Built with Java, Material 3 and a PHP + MySQL backend.
 
 ---
 
